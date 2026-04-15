@@ -1,0 +1,10 @@
+{
+  "name": "@ttalk/typescript-config",
+  "private": true,
+  "version": "0.0.1",
+  "exports": {
+    "./base": "./base.json",
+    "./backend": "./backend.json",
+    "./frontend": "./frontend.json"
+  }
+}
